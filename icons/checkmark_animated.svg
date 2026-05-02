@@ -1,0 +1,51 @@
+<svg viewBox="0 0 52 52" width="56" height="56" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .circle-bg {
+      fill: none;
+      stroke: #7ac142;
+      stroke-width: 2;
+      opacity:0.15;
+    }
+    .circle {
+      fill: none;
+      stroke: #7ac142;
+      stroke-width: 2;
+      stroke-dasharray: 166;
+      stroke-dashoffset: 166;
+      animation: circle-draw 0.6s cubic-bezier(0.650,0.000,0.450,1.000) forwards;
+    }
+    .fill {
+      fill: #7ac142;
+      opacity: 0;
+      animation: circle-fill 0.4s cubic-bezier(0.650,0.000,0.450,1.000) 0.4s forwards;
+    }
+    .check {
+      fill: none;
+      stroke: #fff;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 48;
+      stroke-dashoffset: 48;
+      animation: check-draw 0.3s cubic-bezier(0.650,0.000,0.450,1.000) 0.8s forwards;
+    }
+    @keyframes circle-draw {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes circle-fill {
+      to { opacity: 1; }
+    }
+    @keyframes check-draw {
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <!-- Faint background circle for subtlety, optional -->
+  <circle class="circle-bg" cx="26" cy="26" r="25"/>
+  <!-- Animated fill circle, behind white check -->
+  <circle class="fill" cx="26" cy="26" r="25"/>
+  <!-- Main animated stroke circle ("draw" animation) -->
+  <circle class="circle" cx="26" cy="26" r="25"/>
+  <!-- Animated checkmark -->
+  <path class="check" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+</svg>

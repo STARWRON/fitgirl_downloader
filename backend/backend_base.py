@@ -1,6 +1,6 @@
 from bs4 import BeautifulSoup
 import requests, os, threading
-from error_definitions import *
+from exception_definitions import *
 from typing import Callable, List
 from urllib.parse import urlparse
 import concurrent.futures
@@ -44,7 +44,7 @@ def fetch_download_links(fitgirl_url: str, host_start_url: str) -> list:
             if a["href"].startswith(host_start_url):
                 links.append(a["href"])
 
-    if len(list) == 0:
+    if len(links) == 0:
         raise InvalidHost(host_start_url)
 
     return links

@@ -1,0 +1,4 @@
+Checkmark icon original version: https://codepen.io/haniotis/pen/KwvYLO
+
+Conversion into Qt animations and the other icons are mine, however feel free to use them as you see fit
+I have included both SVG versions and the actually used versions (made in PySide6 for Qt usage).
